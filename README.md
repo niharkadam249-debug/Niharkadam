@@ -36,7 +36,7 @@ I'm currently developing my skills and working towards building practical projec
 
  🤝 Connect With Me
 
-- **GitHub:** Niharkadam249-debug
+- **GitHub:** niharkadam249-debug
 - **LinkedIn:** 
 
 ---
